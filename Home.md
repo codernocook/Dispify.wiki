@@ -6,5 +6,5 @@ The bot is open source, you can self host. I hope you like the project!
 
 I work really hard on this project, please star this repo!
 
-Last edit timestamp: 1701779502163.
+Last edit timestamp: 1701779502163.\
 Last commit/update timestamp: 1701779502163.
