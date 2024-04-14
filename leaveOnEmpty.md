@@ -1,0 +1,2 @@
+- Make the bot leave/stay in the channel as soon as all users in the channel quit.
+- Command: `/leaveonempty [option: on/off]`
