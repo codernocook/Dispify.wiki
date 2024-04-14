@@ -1,0 +1,2 @@
+- Make the bot leave/stay in the channel as soon as the queue ends
+- Command: `/leaveonend [option: on/off]`
